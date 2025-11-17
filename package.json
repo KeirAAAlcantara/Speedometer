@@ -1,0 +1,19 @@
+{
+  "name": "speed-tracker-app",
+  "version": "1.0.0",
+  "description": "Speed tracking app for ESP32 sensor triggering",
+  "main": "mock-esp32-server.js",
+  "scripts": {
+    "start": "node mock-esp32-server.js",
+    "server": "node mock-esp32-server.js"
+  },
+  "keywords": [
+    "speed",
+    "tracker",
+    "esp32",
+    "sensor"
+  ],
+  "author": "",
+  "license": "MIT"
+}
+
